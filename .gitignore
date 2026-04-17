@@ -1,0 +1,61 @@
+# ── Sequencing data (large; download from NCBI SRA / ENA) ────────────────
+*.fastq
+*.fastq.gz
+*.fasta
+*.fasta.gz
+
+# ── Binary alignment files (large; reproducible from raw reads) ───────────
+*.bam
+*.bam.bai
+*.sam
+
+# ── Genome index files (auto-generated; not source) ───────────────────────
+# Bowtie2 index
+*.bt2
+# BWA index
+*.amb
+*.ann
+*.bwt
+*.pac
+*.sa
+# Samtools FASTA index
+*.fai
+# gzip BGZF index
+*.gzi
+
+# ── DeepVariant intermediate & output files ───────────────────────────────
+*.tfrecord
+*.tfrecord.gz
+# quickstart intermediate directory
+quickstart-output/intermediate_results_dir/
+
+# ── Compiled binaries and build artifacts ─────────────────────────────────
+*.o
+quick-cliques/bin/
+quick-cliques/build/
+
+# ── Backup / duplicate files (suffix .1 copies in quickstart-testdata) ────
+*.1
+
+# ── run_SARS2 working directory (DeepVariant data; not tracked) ───────────
+run_SARS2/
+
+# ── Nested git repositories (cloned third-party tools) ───────────────────
+# These have their own .git directories; convert to submodules if tracking
+# is needed (git submodule add <url> <path>).
+pangolin/pangolin/
+quick-cliques/
+savage/repo/
+savage2/savage/
+
+# ── Python cache ──────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# ── OS / editor noise ─────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
